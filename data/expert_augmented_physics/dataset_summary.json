@@ -1,0 +1,12 @@
+{
+  "attempts": 2880,
+  "concepts": 35,
+  "exercises": 240,
+  "prerequisite_edges": 48,
+  "profiles": 120,
+  "source_notes": {
+    "expert_completion": "Concept inventory, prerequisite edges, subject-to-concept links, and distractor misconception templates are Codex-authored expert rules.",
+    "limits": "No native student IDs or teacher misconception map; learner profiles and option-level misconception labels are simulated/expert-completed.",
+    "public_raw": "mrohith29/high-school-physics MCQ data plus desimfj/PHYSICS auxiliary domain text."
+  }
+}

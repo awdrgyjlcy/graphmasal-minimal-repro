@@ -1,0 +1,212 @@
+[
+  {
+    "concept_id": "atomic_structure",
+    "description": "Atomic models, energy levels, spectra, and quantization. Example problems: \u8ba1\u7b97\u8d28\u91cf $m=0.01 \\mathrm{~kg}$, \u901f\u7387 $v=300 \\mathrm{~m} / \\mathrm{s}$ \u7684\u5b50\u5f39\u7684\u5fb7\u5e03\u7f57\u610f\u6ce2\u957f\u3002 Calculate the de Broglie wavelength of a bullet with mass $m=0.01 \\mathrm{~kg}$ and velocity $v=300 \\mathrm{~m} / \\mathrm{s}$. \u8bbe\u60f3\u4e00\u8d28\u91cf\u4e3a $m=1 \\mathrm{~g}$ \u7684\u5c0f\u73e0\u5b50\u60ac\u6302\u5728\u4e00\u4e2a\u5c0f\u8f7b\u5f39\u7c27\u4e0b\u9762\u505a\u632f\u5e45\u4e3a $A=1 \\mathrm{~mm}$ \u7684\u8c10\u632f\u52a8\u3002\u5f39\u7c27\u7684\u52b2\u5ea6\u7cfb\u6570\u4e3a $k=0.1 \\mathrm{~N} / \\mathrm{m}$ \u3002\u6309\u91cf\u5b50\u7406\u8bba\u8ba1\u7b97\uff0c\u6b64\u5f39\u7c27\u632f\u5b50\u7684\u80fd\u7ea7\u95f4\u9694\u591a\u5927\uff1f\u548c\u5b83\u73b0\u6709\u7684\u632f\u52a8\u80fd\u91cf\u5bf9\u5e94\u7684\u91cf\u5b50\u6570 $n$ \u662f\u591a\u5c11?",
+    "difficulty": 0.42,
+    "name": "Atomic structure"
+  },
+  {
+    "concept_id": "capacitance",
+    "description": "Capacitors, stored energy, dielectric effects, and circuits with capacitors. Example problems: \u4e00\u5927\u5e73\u9762\u4e2d\u90e8\u6709\u4e00\u534a\u5f84\u4e3a $R$ \u7684\u5c0f\u5b54, \u8bbe\u5e73\u9762\u5747\u5300\u5e26\u7535, \u9762\u7535\u8377\u5bc6\u5ea6\u4e3a $\\sigma_{0}$, \u6c42\u901a\u8fc7\u5c0f\u5b54\u4e2d\u5fc3\u5e76\u4e0e\u5e73\u9762\u5782\u76f4\u7684\u76f4\u7ebf\u4e0a\u7684\u573a\u5f3a\u5206\u5e03\u3002 A large plane has a small hole with a radius of $R$ in the middle. Assume the plane is uniformly charged with a surface charge density of $\\sigma_{0}$. Find the field distribution along the line that passes through the center of the hole an \u7ea2\u5b9d\u77f3\u6fc0\u5149\u5668\u4e2d\u7684\u8109\u51b2\u6c19\u706f\u5e38\u7528 $2000 \\mu \\mathrm{~F}$ \u7684\u7535\u5bb9\u5668\u5145\u7535\u5230 4000 V \u540e\u653e\u7535\u65f6\u7684\u77ac\u65f6\u5927\u7535\u6d41\u6765\u4f7f\u4e4b\u53d1\u5149\uff0c\u5982\u7535\u6e90\u7ed9\u7535\u5bb9\u5668\u5145\u7535\u65f6\u7684\u6700\u5927\u8f93\u51fa\u7535\u6d41\u4e3a 1 A \uff0c\u6c42\u6b64\u5145\u7535\u7535\u8def\u7684\u6700\u5c0f\u65f6\u95f4\u5e38\u6570\u3002\u8109\u51b2\u6c19\u706f\u653e\u7535\u65f6\uff0c\u5176\u706f\u7ba1\u5185\u7535\u963b\u8fd1\u4f3c\u4e3a $0.5 \\Omega$ \uff0c\u6c42\u6700\u5927\u653e\u7535\u7535\u6d41\u53ca\u653e\u7535\u7535\u8def\u7684\u65f6\u95f4\u5e38\u6570\u3002",
+    "difficulty": 0.52,
+    "name": "Capacitance"
+  },
+  {
+    "concept_id": "circular_motion",
+    "description": "Centripetal acceleration, centripetal force, and orbital motion.",
+    "difficulty": 0.48,
+    "name": "Circular motion"
+  },
+  {
+    "concept_id": "current_resistance",
+    "description": "Current, voltage, resistance, Ohm's law, and electrical power. Example problems: \u4e00\u5927\u5e73\u9762\u4e2d\u90e8\u6709\u4e00\u534a\u5f84\u4e3a $R$ \u7684\u5c0f\u5b54, \u8bbe\u5e73\u9762\u5747\u5300\u5e26\u7535, \u9762\u7535\u8377\u5bc6\u5ea6\u4e3a $\\sigma_{0}$, \u6c42\u901a\u8fc7\u5c0f\u5b54\u4e2d\u5fc3\u5e76\u4e0e\u5e73\u9762\u5782\u76f4\u7684\u76f4\u7ebf\u4e0a\u7684\u573a\u5f3a\u5206\u5e03\u3002 A large plane has a small hole with a radius of $R$ in the middle. Assume the plane is uniformly charged with a surface charge density of $\\sigma_{0}$. Find the field distribution along the line that passes through the center of the hole an \u7ea2\u5b9d\u77f3\u6fc0\u5149\u5668\u4e2d\u7684\u8109\u51b2\u6c19\u706f\u5e38\u7528 $2000 \\mu \\mathrm{~F}$ \u7684\u7535\u5bb9\u5668\u5145\u7535\u5230 4000 V \u540e\u653e\u7535\u65f6\u7684\u77ac\u65f6\u5927\u7535\u6d41\u6765\u4f7f\u4e4b\u53d1\u5149\uff0c\u5982\u7535\u6e90\u7ed9\u7535\u5bb9\u5668\u5145\u7535\u65f6\u7684\u6700\u5927\u8f93\u51fa\u7535\u6d41\u4e3a 1 A \uff0c\u6c42\u6b64\u5145\u7535\u7535\u8def\u7684\u6700\u5c0f\u65f6\u95f4\u5e38\u6570\u3002\u8109\u51b2\u6c19\u706f\u653e\u7535\u65f6\uff0c\u5176\u706f\u7ba1\u5185\u7535\u963b\u8fd1\u4f3c\u4e3a $0.5 \\Omega$ \uff0c\u6c42\u6700\u5927\u653e\u7535\u7535\u6d41\u53ca\u653e\u7535\u7535\u8def\u7684\u65f6\u95f4\u5e38\u6570\u3002",
+    "difficulty": 0.38,
+    "name": "Current and resistance"
+  },
+  {
+    "concept_id": "dc_circuits",
+    "description": "Series and parallel circuits, Kirchhoff laws, and equivalent resistance. Example problems: \u4e00\u5927\u5e73\u9762\u4e2d\u90e8\u6709\u4e00\u534a\u5f84\u4e3a $R$ \u7684\u5c0f\u5b54, \u8bbe\u5e73\u9762\u5747\u5300\u5e26\u7535, \u9762\u7535\u8377\u5bc6\u5ea6\u4e3a $\\sigma_{0}$, \u6c42\u901a\u8fc7\u5c0f\u5b54\u4e2d\u5fc3\u5e76\u4e0e\u5e73\u9762\u5782\u76f4\u7684\u76f4\u7ebf\u4e0a\u7684\u573a\u5f3a\u5206\u5e03\u3002 A large plane has a small hole with a radius of $R$ in the middle. Assume the plane is uniformly charged with a surface charge density of $\\sigma_{0}$. Find the field distribution along the line that passes through the center of the hole an \u7ea2\u5b9d\u77f3\u6fc0\u5149\u5668\u4e2d\u7684\u8109\u51b2\u6c19\u706f\u5e38\u7528 $2000 \\mu \\mathrm{~F}$ \u7684\u7535\u5bb9\u5668\u5145\u7535\u5230 4000 V \u540e\u653e\u7535\u65f6\u7684\u77ac\u65f6\u5927\u7535\u6d41\u6765\u4f7f\u4e4b\u53d1\u5149\uff0c\u5982\u7535\u6e90\u7ed9\u7535\u5bb9\u5668\u5145\u7535\u65f6\u7684\u6700\u5927\u8f93\u51fa\u7535\u6d41\u4e3a 1 A \uff0c\u6c42\u6b64\u5145\u7535\u7535\u8def\u7684\u6700\u5c0f\u65f6\u95f4\u5e38\u6570\u3002\u8109\u51b2\u6c19\u706f\u653e\u7535\u65f6\uff0c\u5176\u706f\u7ba1\u5185\u7535\u963b\u8fd1\u4f3c\u4e3a $0.5 \\Omega$ \uff0c\u6c42\u6700\u5927\u653e\u7535\u7535\u6d41\u53ca\u653e\u7535\u7535\u8def\u7684\u65f6\u95f4\u5e38\u6570\u3002",
+    "difficulty": 0.5,
+    "name": "DC circuits"
+  },
+  {
+    "concept_id": "electromagnetic_induction",
+    "description": "Flux, Faraday's law, Lenz's law, and induced emf.",
+    "difficulty": 0.6,
+    "name": "Electromagnetic induction"
+  },
+  {
+    "concept_id": "electromagnetic_waves",
+    "description": "EM wave propagation, spectrum, and wave-particle context.",
+    "difficulty": 0.58,
+    "name": "Electromagnetic waves"
+  },
+  {
+    "concept_id": "electrostatics",
+    "description": "Charge, Coulomb force, electric field, and electric potential. Example problems: \u4e00\u5927\u5e73\u9762\u4e2d\u90e8\u6709\u4e00\u534a\u5f84\u4e3a $R$ \u7684\u5c0f\u5b54, \u8bbe\u5e73\u9762\u5747\u5300\u5e26\u7535, \u9762\u7535\u8377\u5bc6\u5ea6\u4e3a $\\sigma_{0}$, \u6c42\u901a\u8fc7\u5c0f\u5b54\u4e2d\u5fc3\u5e76\u4e0e\u5e73\u9762\u5782\u76f4\u7684\u76f4\u7ebf\u4e0a\u7684\u573a\u5f3a\u5206\u5e03\u3002 A large plane has a small hole with a radius of $R$ in the middle. Assume the plane is uniformly charged with a surface charge density of $\\sigma_{0}$. Find the field distribution along the line that passes through the center of the hole an \u7ea2\u5b9d\u77f3\u6fc0\u5149\u5668\u4e2d\u7684\u8109\u51b2\u6c19\u706f\u5e38\u7528 $2000 \\mu \\mathrm{~F}$ \u7684\u7535\u5bb9\u5668\u5145\u7535\u5230 4000 V \u540e\u653e\u7535\u65f6\u7684\u77ac\u65f6\u5927\u7535\u6d41\u6765\u4f7f\u4e4b\u53d1\u5149\uff0c\u5982\u7535\u6e90\u7ed9\u7535\u5bb9\u5668\u5145\u7535\u65f6\u7684\u6700\u5927\u8f93\u51fa\u7535\u6d41\u4e3a 1 A \uff0c\u6c42\u6b64\u5145\u7535\u7535\u8def\u7684\u6700\u5c0f\u65f6\u95f4\u5e38\u6570\u3002\u8109\u51b2\u6c19\u706f\u653e\u7535\u65f6\uff0c\u5176\u706f\u7ba1\u5185\u7535\u963b\u8fd1\u4f3c\u4e3a $0.5 \\Omega$ \uff0c\u6c42\u6700\u5927\u653e\u7535\u7535\u6d41\u53ca\u653e\u7535\u7535\u8def\u7684\u65f6\u95f4\u5e38\u6570\u3002",
+    "difficulty": 0.4,
+    "name": "Electrostatics"
+  },
+  {
+    "concept_id": "friction",
+    "description": "Static and kinetic friction and normal-force dependence.",
+    "difficulty": 0.44,
+    "name": "Friction"
+  },
+  {
+    "concept_id": "gas_laws",
+    "description": "Ideal gas law, pressure, volume, temperature, and thermodynamic processes. Example problems: \u6c7d\u5316\u8fc7\u7a0b\u3002\u538b\u5f3a\u4e3a $1.013 \\times 10^{5} \\mathrm{~Pa}$ \u65f6, 1 mol \u7684\u6c34\u5728 $100^{\\circ} \\mathrm{C}$ \u53d8\u6210\u6c34\u84b8\u6c14, \u5b83\u7684\u5185\u80fd\u589e\u52a0\u591a\u5c11\uff1f\u5df2\u77e5\u5728\u6b64\u538b\u5f3a\u548c\u6e29\u5ea6\u4e0b\uff0c\u6c34\u548c\u6c34\u84b8\u6c14\u7684\u6469\u5c14\u4f53\u79ef\u5206\u522b\u4e3a $V_{1, \\mathrm{~m}}=18.8 \\mathrm{~cm}^{3} / \\mathrm{mol}$ \u548c $V_{\\phi, \\mathrm{m}}=3.01 \\times 10^{4} \\mathrm{~cm}^{3} The process of vaporization. At a pressure of $1.013 \\times 10^{5} \\mathrm{~Pa}$, how much does the internal energy of 1 mol of water increase when it turns into steam at $100^{\\circ} \\mathrm{C}$? It is known that at this pressure and tempe \u70ed\u6c34\u71b5\u53d8\u3002\u628a 1 kg, 20\u00b0C \u7684\u6c34\u653e\u5230 100\u00b0C \u7684\u7089\u5b50\u4e0a\u52a0\u70ed, \u6700\u540e\u8fbe\u5230 100\u00b0C, \u6c34\u7684\u6bd4\u70ed\u662f 4.18 \u00d7 10\u00b3 J/(kg \u00b7 K) \u3002\u5206\u522b\u6c42\u6c34\u548c\u7089\u5b50\u7684\u71b5\u53d8 \u0394S_w, \u0394S_l \u3002",
+    "difficulty": 0.48,
+    "name": "Gas laws"
+  },
+  {
+    "concept_id": "gravitation",
+    "description": "Newtonian gravity, orbital speed, and gravitational field.",
+    "difficulty": 0.52,
+    "name": "Gravitation"
+  },
+  {
+    "concept_id": "heat_temperature",
+    "description": "Temperature scales, heat transfer, heat capacity, and calorimetry. Example problems: \u6c7d\u5316\u8fc7\u7a0b\u3002\u538b\u5f3a\u4e3a $1.013 \\times 10^{5} \\mathrm{~Pa}$ \u65f6, 1 mol \u7684\u6c34\u5728 $100^{\\circ} \\mathrm{C}$ \u53d8\u6210\u6c34\u84b8\u6c14, \u5b83\u7684\u5185\u80fd\u589e\u52a0\u591a\u5c11\uff1f\u5df2\u77e5\u5728\u6b64\u538b\u5f3a\u548c\u6e29\u5ea6\u4e0b\uff0c\u6c34\u548c\u6c34\u84b8\u6c14\u7684\u6469\u5c14\u4f53\u79ef\u5206\u522b\u4e3a $V_{1, \\mathrm{~m}}=18.8 \\mathrm{~cm}^{3} / \\mathrm{mol}$ \u548c $V_{\\phi, \\mathrm{m}}=3.01 \\times 10^{4} \\mathrm{~cm}^{3} The process of vaporization. At a pressure of $1.013 \\times 10^{5} \\mathrm{~Pa}$, how much does the internal energy of 1 mol of water increase when it turns into steam at $100^{\\circ} \\mathrm{C}$? It is known that at this pressure and tempe \u70ed\u6c34\u71b5\u53d8\u3002\u628a 1 kg, 20\u00b0C \u7684\u6c34\u653e\u5230 100\u00b0C \u7684\u7089\u5b50\u4e0a\u52a0\u70ed, \u6700\u540e\u8fbe\u5230 100\u00b0C, \u6c34\u7684\u6bd4\u70ed\u662f 4.18 \u00d7 10\u00b3 J/(kg \u00b7 K) \u3002\u5206\u522b\u6c42\u6c34\u548c\u7089\u5b50\u7684\u71b5\u53d8 \u0394S_w, \u0394S_l \u3002",
+    "difficulty": 0.3,
+    "name": "Heat and temperature"
+  },
+  {
+    "concept_id": "kinematics_motion",
+    "description": "Position, displacement, velocity, acceleration, and motion graphs. Example problems: \u5c06\u6241\u5e73\u7684\u77f3\u5b50\u5411\u6c34\u9762\u5feb\u901f\u629b\u51fa, \u77f3\u5b50\u53ef\u80fd\u4f1a\u5728\u6c34\u9762\u4e0a\u4e00\u8df3\u4e00\u8df3\u5730\u98de\u5411\u8fdc\u65b9\uff0c\u4fd7\u79f0\"\u6253\u6c34\u6f02\"\u3002\u8981\u4f7f\u77f3\u5b50\u4ece\u6c34\u9762\u8df3\u8d77\u4ea7\u751f\"\u6c34\u6f02\"\u6548\u679c\uff0c\u77f3\u5b50\u63a5\u89e6\u6c34\u9762\u65f6\u7684\u901f\u5ea6\u65b9\u5411\u4e0e\u6c34\u9762\u7684\u5939\u89d2\u4e0d\u80fd\u5927\u4e8e $\\theta$ \u3002\u4e3a\u4e86\u89c2\u5bdf\u5230\"\u6c34\u6f02\"\uff0c\u4e00\u540c\u5b66\u5c06\u4e00\u77f3\u5b50\u4ece\u8ddd\u6c34\u9762\u9ad8\u5ea6\u4e3a $h$ \u5904\u6c34\u5e73\u629b\u51fa\uff0c\u629b\u51fa\u901f\u5ea6\u7684\u6700\u5c0f\u503c\u4e3a\u591a\u5c11\uff1f\uff08\u4e0d\u8ba1\u77f3\u5b50\u5728\u7a7a\u4e2d\u98de\u884c\u65f6\u7684\u7a7a\u6c14\u963b\u529b\uff0c\u91cd\u529b\u52a0\u901f\u5ea6\u5927\u5c0f\u4e3a $g$ \uff09 To make a flat stone skip across the water surface when thrown quickly, the stone may bounce and fly towards the distance, commonly known as \"stone skipping.\" To achieve the \"stone skipping\" effect, the angle between the direction of the st \u4e00\u8f86\u6c7d\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e00\u6b21\u5b89\u88c5\u6210\u4e0e\u6c34\u5e73\u65b9\u5411\u503e\u659c\u89d2\u4e3a $\\beta_{1}=30^{\\circ}$ \uff0c\u53e6\u4e00\u6b21\u5b89\u88c5\u6210\u503e\u89d2\u4e3a $\\beta_{2}=15^{\\circ}$ \u3002\u95ee\u6c7d\u8f66\u4e24\u6b21\u901f\u5ea6\u4e4b\u6bd4 $\\frac{v_{1}}{v_{2}}$ \u4e3a\u591a\u5c11\u65f6\uff0c\u53f8\u673a\u90fd\u662f\u770b\u89c1\u51b0\u96f9\u90fd\u662f\u4ee5\u575a\u76f4\u65b9\u5411\u4ece\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e0a\u5f39\u5f00\uff1f\uff08\u51b0\u96f9\u76f8\u5bf9\u5730\u9762\u662f\u575a\u76f4\u4e0b\u843d\u7684\uff09",
+    "difficulty": 0.28,
+    "name": "Kinematics"
+  },
+  {
+    "concept_id": "lenses",
+    "description": "Thin lenses, focal length, magnification, and image properties. Example problems: \u7528\u767d\u5149\u4f5c\u5149\u6e90\u89c2\u5bdf\u53cc\u7f1d\u5e72\u6d89\u3002\u8bbe\u7f1d\u95f4\u8ddd\u4e3a $d$ \uff0c\u8bd5\u6c42\u80fd\u89c2\u5bdf\u5230\u7684\u6e05\u6670\u53ef\u89c1\u5149\u8c31\u7684\u7ea7\u6b21\u3002 Use white light as the light source to observe double-slit interference. Let the slit spacing be $d$. Try to find the order of the clearly visible spectrum that can be observed. \u5728\u901a\u5e38\u4eae\u5ea6\u4e0b, \u4eba\u773c\u77b3\u5b54\u76f4\u5f84\u7ea6\u4e3a 3 mm , \u540c\u4eba\u773c\u7684\u6700\u5c0f\u5206\u8fa8\u89d2\u662f\u591a\u5927? \u8fdc\u5904\u4e24\u6839\u7ec6\u4e1d\u4e4b\u95f4\u7684\u8ddd\u79bb\u4e3a $2.0 \\mathrm{~mm}$, \u540c\u7ec6\u4e1d\u79bb\u5f00\u591a\u8fdc\u65f6\u4eba\u773c\u6070\u80fd\u5206\u8fa8?",
+    "difficulty": 0.48,
+    "name": "Lenses and optical instruments"
+  },
+  {
+    "concept_id": "magnetism",
+    "description": "Magnetic field, force on moving charge, and force on current-carrying wires.",
+    "difficulty": 0.5,
+    "name": "Magnetism"
+  },
+  {
+    "concept_id": "measurement_uncertainty",
+    "description": "Error, significant figures, graph slope, and experimental interpretation.",
+    "difficulty": 0.3,
+    "name": "Measurement uncertainty"
+  },
+  {
+    "concept_id": "measurement_units",
+    "description": "SI units, dimensional consistency, and unit conversion. Example problems: \u5c06\u6241\u5e73\u7684\u77f3\u5b50\u5411\u6c34\u9762\u5feb\u901f\u629b\u51fa, \u77f3\u5b50\u53ef\u80fd\u4f1a\u5728\u6c34\u9762\u4e0a\u4e00\u8df3\u4e00\u8df3\u5730\u98de\u5411\u8fdc\u65b9\uff0c\u4fd7\u79f0\"\u6253\u6c34\u6f02\"\u3002\u8981\u4f7f\u77f3\u5b50\u4ece\u6c34\u9762\u8df3\u8d77\u4ea7\u751f\"\u6c34\u6f02\"\u6548\u679c\uff0c\u77f3\u5b50\u63a5\u89e6\u6c34\u9762\u65f6\u7684\u901f\u5ea6\u65b9\u5411\u4e0e\u6c34\u9762\u7684\u5939\u89d2\u4e0d\u80fd\u5927\u4e8e $\\theta$ \u3002\u4e3a\u4e86\u89c2\u5bdf\u5230\"\u6c34\u6f02\"\uff0c\u4e00\u540c\u5b66\u5c06\u4e00\u77f3\u5b50\u4ece\u8ddd\u6c34\u9762\u9ad8\u5ea6\u4e3a $h$ \u5904\u6c34\u5e73\u629b\u51fa\uff0c\u629b\u51fa\u901f\u5ea6\u7684\u6700\u5c0f\u503c\u4e3a\u591a\u5c11\uff1f\uff08\u4e0d\u8ba1\u77f3\u5b50\u5728\u7a7a\u4e2d\u98de\u884c\u65f6\u7684\u7a7a\u6c14\u963b\u529b\uff0c\u91cd\u529b\u52a0\u901f\u5ea6\u5927\u5c0f\u4e3a $g$ \uff09 To make a flat stone skip across the water surface when thrown quickly, the stone may bounce and fly towards the distance, commonly known as \"stone skipping.\" To achieve the \"stone skipping\" effect, the angle between the direction of the st \u4e00\u8f86\u6c7d\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e00\u6b21\u5b89\u88c5\u6210\u4e0e\u6c34\u5e73\u65b9\u5411\u503e\u659c\u89d2\u4e3a $\\beta_{1}=30^{\\circ}$ \uff0c\u53e6\u4e00\u6b21\u5b89\u88c5\u6210\u503e\u89d2\u4e3a $\\beta_{2}=15^{\\circ}$ \u3002\u95ee\u6c7d\u8f66\u4e24\u6b21\u901f\u5ea6\u4e4b\u6bd4 $\\frac{v_{1}}{v_{2}}$ \u4e3a\u591a\u5c11\u65f6\uff0c\u53f8\u673a\u90fd\u662f\u770b\u89c1\u51b0\u96f9\u90fd\u662f\u4ee5\u575a\u76f4\u65b9\u5411\u4ece\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e0a\u5f39\u5f00\uff1f\uff08\u51b0\u96f9\u76f8\u5bf9\u5730\u9762\u662f\u575a\u76f4\u4e0b\u843d\u7684\uff09",
+    "difficulty": 0.16,
+    "name": "Measurement and units"
+  },
+  {
+    "concept_id": "momentum",
+    "description": "Momentum conservation, impulse, collisions, and explosions.",
+    "difficulty": 0.46,
+    "name": "Momentum and impulse"
+  },
+  {
+    "concept_id": "newton_laws",
+    "description": "Force, mass, acceleration, free-body diagrams, and equilibrium of forces. Example problems: \u5c06\u6241\u5e73\u7684\u77f3\u5b50\u5411\u6c34\u9762\u5feb\u901f\u629b\u51fa, \u77f3\u5b50\u53ef\u80fd\u4f1a\u5728\u6c34\u9762\u4e0a\u4e00\u8df3\u4e00\u8df3\u5730\u98de\u5411\u8fdc\u65b9\uff0c\u4fd7\u79f0\"\u6253\u6c34\u6f02\"\u3002\u8981\u4f7f\u77f3\u5b50\u4ece\u6c34\u9762\u8df3\u8d77\u4ea7\u751f\"\u6c34\u6f02\"\u6548\u679c\uff0c\u77f3\u5b50\u63a5\u89e6\u6c34\u9762\u65f6\u7684\u901f\u5ea6\u65b9\u5411\u4e0e\u6c34\u9762\u7684\u5939\u89d2\u4e0d\u80fd\u5927\u4e8e $\\theta$ \u3002\u4e3a\u4e86\u89c2\u5bdf\u5230\"\u6c34\u6f02\"\uff0c\u4e00\u540c\u5b66\u5c06\u4e00\u77f3\u5b50\u4ece\u8ddd\u6c34\u9762\u9ad8\u5ea6\u4e3a $h$ \u5904\u6c34\u5e73\u629b\u51fa\uff0c\u629b\u51fa\u901f\u5ea6\u7684\u6700\u5c0f\u503c\u4e3a\u591a\u5c11\uff1f\uff08\u4e0d\u8ba1\u77f3\u5b50\u5728\u7a7a\u4e2d\u98de\u884c\u65f6\u7684\u7a7a\u6c14\u963b\u529b\uff0c\u91cd\u529b\u52a0\u901f\u5ea6\u5927\u5c0f\u4e3a $g$ \uff09 To make a flat stone skip across the water surface when thrown quickly, the stone may bounce and fly towards the distance, commonly known as \"stone skipping.\" To achieve the \"stone skipping\" effect, the angle between the direction of the st \u4e00\u8f86\u6c7d\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e00\u6b21\u5b89\u88c5\u6210\u4e0e\u6c34\u5e73\u65b9\u5411\u503e\u659c\u89d2\u4e3a $\\beta_{1}=30^{\\circ}$ \uff0c\u53e6\u4e00\u6b21\u5b89\u88c5\u6210\u503e\u89d2\u4e3a $\\beta_{2}=15^{\\circ}$ \u3002\u95ee\u6c7d\u8f66\u4e24\u6b21\u901f\u5ea6\u4e4b\u6bd4 $\\frac{v_{1}}{v_{2}}$ \u4e3a\u591a\u5c11\u65f6\uff0c\u53f8\u673a\u90fd\u662f\u770b\u89c1\u51b0\u96f9\u90fd\u662f\u4ee5\u575a\u76f4\u65b9\u5411\u4ece\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e0a\u5f39\u5f00\uff1f\uff08\u51b0\u96f9\u76f8\u5bf9\u5730\u9762\u662f\u575a\u76f4\u4e0b\u843d\u7684\uff09",
+    "difficulty": 0.36,
+    "name": "Newton's laws"
+  },
+  {
+    "concept_id": "nuclear_physics",
+    "description": "Radioactivity, binding energy, fission, fusion, and decay. Example problems: \u8ba1\u7b97\u8d28\u91cf $m=0.01 \\mathrm{~kg}$, \u901f\u7387 $v=300 \\mathrm{~m} / \\mathrm{s}$ \u7684\u5b50\u5f39\u7684\u5fb7\u5e03\u7f57\u610f\u6ce2\u957f\u3002 Calculate the de Broglie wavelength of a bullet with mass $m=0.01 \\mathrm{~kg}$ and velocity $v=300 \\mathrm{~m} / \\mathrm{s}$. \u8bbe\u60f3\u4e00\u8d28\u91cf\u4e3a $m=1 \\mathrm{~g}$ \u7684\u5c0f\u73e0\u5b50\u60ac\u6302\u5728\u4e00\u4e2a\u5c0f\u8f7b\u5f39\u7c27\u4e0b\u9762\u505a\u632f\u5e45\u4e3a $A=1 \\mathrm{~mm}$ \u7684\u8c10\u632f\u52a8\u3002\u5f39\u7c27\u7684\u52b2\u5ea6\u7cfb\u6570\u4e3a $k=0.1 \\mathrm{~N} / \\mathrm{m}$ \u3002\u6309\u91cf\u5b50\u7406\u8bba\u8ba1\u7b97\uff0c\u6b64\u5f39\u7c27\u632f\u5b50\u7684\u80fd\u7ea7\u95f4\u9694\u591a\u5927\uff1f\u548c\u5b83\u73b0\u6709\u7684\u632f\u52a8\u80fd\u91cf\u5bf9\u5e94\u7684\u91cf\u5b50\u6570 $n$ \u662f\u591a\u5c11?",
+    "difficulty": 0.56,
+    "name": "Nuclear physics"
+  },
+  {
+    "concept_id": "photoelectric_effect",
+    "description": "Photon energy, work function, threshold frequency, and stopping potential. Example problems: \u8ba1\u7b97\u8d28\u91cf $m=0.01 \\mathrm{~kg}$, \u901f\u7387 $v=300 \\mathrm{~m} / \\mathrm{s}$ \u7684\u5b50\u5f39\u7684\u5fb7\u5e03\u7f57\u610f\u6ce2\u957f\u3002 Calculate the de Broglie wavelength of a bullet with mass $m=0.01 \\mathrm{~kg}$ and velocity $v=300 \\mathrm{~m} / \\mathrm{s}$. \u8bbe\u60f3\u4e00\u8d28\u91cf\u4e3a $m=1 \\mathrm{~g}$ \u7684\u5c0f\u73e0\u5b50\u60ac\u6302\u5728\u4e00\u4e2a\u5c0f\u8f7b\u5f39\u7c27\u4e0b\u9762\u505a\u632f\u5e45\u4e3a $A=1 \\mathrm{~mm}$ \u7684\u8c10\u632f\u52a8\u3002\u5f39\u7c27\u7684\u52b2\u5ea6\u7cfb\u6570\u4e3a $k=0.1 \\mathrm{~N} / \\mathrm{m}$ \u3002\u6309\u91cf\u5b50\u7406\u8bba\u8ba1\u7b97\uff0c\u6b64\u5f39\u7c27\u632f\u5b50\u7684\u80fd\u7ea7\u95f4\u9694\u591a\u5927\uff1f\u548c\u5b83\u73b0\u6709\u7684\u632f\u52a8\u80fd\u91cf\u5bf9\u5e94\u7684\u91cf\u5b50\u6570 $n$ \u662f\u591a\u5c11?",
+    "difficulty": 0.54,
+    "name": "Photoelectric effect"
+  },
+  {
+    "concept_id": "power",
+    "description": "Rate of doing work and energy transfer per unit time.",
+    "difficulty": 0.38,
+    "name": "Power"
+  },
+  {
+    "concept_id": "projectile_motion",
+    "description": "Two-dimensional motion under gravity with independent components.",
+    "difficulty": 0.4,
+    "name": "Projectile motion"
+  },
+  {
+    "concept_id": "reflection",
+    "description": "Reflection law, mirrors, and image formation. Example problems: \u7528\u767d\u5149\u4f5c\u5149\u6e90\u89c2\u5bdf\u53cc\u7f1d\u5e72\u6d89\u3002\u8bbe\u7f1d\u95f4\u8ddd\u4e3a $d$ \uff0c\u8bd5\u6c42\u80fd\u89c2\u5bdf\u5230\u7684\u6e05\u6670\u53ef\u89c1\u5149\u8c31\u7684\u7ea7\u6b21\u3002 Use white light as the light source to observe double-slit interference. Let the slit spacing be $d$. Try to find the order of the clearly visible spectrum that can be observed. \u5728\u901a\u5e38\u4eae\u5ea6\u4e0b, \u4eba\u773c\u77b3\u5b54\u76f4\u5f84\u7ea6\u4e3a 3 mm , \u540c\u4eba\u773c\u7684\u6700\u5c0f\u5206\u8fa8\u89d2\u662f\u591a\u5927? \u8fdc\u5904\u4e24\u6839\u7ec6\u4e1d\u4e4b\u95f4\u7684\u8ddd\u79bb\u4e3a $2.0 \\mathrm{~mm}$, \u540c\u7ec6\u4e1d\u79bb\u5f00\u591a\u8fdc\u65f6\u4eba\u773c\u6070\u80fd\u5206\u8fa8?",
+    "difficulty": 0.3,
+    "name": "Reflection"
+  },
+  {
+    "concept_id": "refraction",
+    "description": "Snell's law, refractive index, and total internal reflection. Example problems: \u7528\u767d\u5149\u4f5c\u5149\u6e90\u89c2\u5bdf\u53cc\u7f1d\u5e72\u6d89\u3002\u8bbe\u7f1d\u95f4\u8ddd\u4e3a $d$ \uff0c\u8bd5\u6c42\u80fd\u89c2\u5bdf\u5230\u7684\u6e05\u6670\u53ef\u89c1\u5149\u8c31\u7684\u7ea7\u6b21\u3002 Use white light as the light source to observe double-slit interference. Let the slit spacing be $d$. Try to find the order of the clearly visible spectrum that can be observed. \u5728\u901a\u5e38\u4eae\u5ea6\u4e0b, \u4eba\u773c\u77b3\u5b54\u76f4\u5f84\u7ea6\u4e3a 3 mm , \u540c\u4eba\u773c\u7684\u6700\u5c0f\u5206\u8fa8\u89d2\u662f\u591a\u5927? \u8fdc\u5904\u4e24\u6839\u7ec6\u4e1d\u4e4b\u95f4\u7684\u8ddd\u79bb\u4e3a $2.0 \\mathrm{~mm}$, \u540c\u7ec6\u4e1d\u79bb\u5f00\u591a\u8fdc\u65f6\u4eba\u773c\u6070\u80fd\u5206\u8fa8?",
+    "difficulty": 0.38,
+    "name": "Refraction"
+  },
+  {
+    "concept_id": "rotational_motion",
+    "description": "Torque, angular variables, moment of inertia, and rotational equilibrium.",
+    "difficulty": 0.55,
+    "name": "Rotational motion"
+  },
+  {
+    "concept_id": "semiconductors",
+    "description": "Band structure, p-n junctions, diodes, and transistor basics. Example problems: \u8ba1\u7b97\u8d28\u91cf $m=0.01 \\mathrm{~kg}$, \u901f\u7387 $v=300 \\mathrm{~m} / \\mathrm{s}$ \u7684\u5b50\u5f39\u7684\u5fb7\u5e03\u7f57\u610f\u6ce2\u957f\u3002 Calculate the de Broglie wavelength of a bullet with mass $m=0.01 \\mathrm{~kg}$ and velocity $v=300 \\mathrm{~m} / \\mathrm{s}$. \u8bbe\u60f3\u4e00\u8d28\u91cf\u4e3a $m=1 \\mathrm{~g}$ \u7684\u5c0f\u73e0\u5b50\u60ac\u6302\u5728\u4e00\u4e2a\u5c0f\u8f7b\u5f39\u7c27\u4e0b\u9762\u505a\u632f\u5e45\u4e3a $A=1 \\mathrm{~mm}$ \u7684\u8c10\u632f\u52a8\u3002\u5f39\u7c27\u7684\u52b2\u5ea6\u7cfb\u6570\u4e3a $k=0.1 \\mathrm{~N} / \\mathrm{m}$ \u3002\u6309\u91cf\u5b50\u7406\u8bba\u8ba1\u7b97\uff0c\u6b64\u5f39\u7c27\u632f\u5b50\u7684\u80fd\u7ea7\u95f4\u9694\u591a\u5927\uff1f\u548c\u5b83\u73b0\u6709\u7684\u632f\u52a8\u80fd\u91cf\u5bf9\u5e94\u7684\u91cf\u5b50\u6570 $n$ \u662f\u591a\u5c11?",
+    "difficulty": 0.5,
+    "name": "Semiconductors and diodes"
+  },
+  {
+    "concept_id": "shm",
+    "description": "Oscillation period, restoring force, phase, and energy.",
+    "difficulty": 0.56,
+    "name": "Simple harmonic motion"
+  },
+  {
+    "concept_id": "sound",
+    "description": "Sound waves, intensity, resonance, and Doppler effect.",
+    "difficulty": 0.4,
+    "name": "Sound"
+  },
+  {
+    "concept_id": "thermal_expansion",
+    "description": "Linear, area, and volume expansion with temperature. Example problems: \u6c7d\u5316\u8fc7\u7a0b\u3002\u538b\u5f3a\u4e3a $1.013 \\times 10^{5} \\mathrm{~Pa}$ \u65f6, 1 mol \u7684\u6c34\u5728 $100^{\\circ} \\mathrm{C}$ \u53d8\u6210\u6c34\u84b8\u6c14, \u5b83\u7684\u5185\u80fd\u589e\u52a0\u591a\u5c11\uff1f\u5df2\u77e5\u5728\u6b64\u538b\u5f3a\u548c\u6e29\u5ea6\u4e0b\uff0c\u6c34\u548c\u6c34\u84b8\u6c14\u7684\u6469\u5c14\u4f53\u79ef\u5206\u522b\u4e3a $V_{1, \\mathrm{~m}}=18.8 \\mathrm{~cm}^{3} / \\mathrm{mol}$ \u548c $V_{\\phi, \\mathrm{m}}=3.01 \\times 10^{4} \\mathrm{~cm}^{3} The process of vaporization. At a pressure of $1.013 \\times 10^{5} \\mathrm{~Pa}$, how much does the internal energy of 1 mol of water increase when it turns into steam at $100^{\\circ} \\mathrm{C}$? It is known that at this pressure and tempe \u70ed\u6c34\u71b5\u53d8\u3002\u628a 1 kg, 20\u00b0C \u7684\u6c34\u653e\u5230 100\u00b0C \u7684\u7089\u5b50\u4e0a\u52a0\u70ed, \u6700\u540e\u8fbe\u5230 100\u00b0C, \u6c34\u7684\u6bd4\u70ed\u662f 4.18 \u00d7 10\u00b3 J/(kg \u00b7 K) \u3002\u5206\u522b\u6c42\u6c34\u548c\u7089\u5b50\u7684\u71b5\u53d8 \u0394S_w, \u0394S_l \u3002",
+    "difficulty": 0.38,
+    "name": "Thermal expansion"
+  },
+  {
+    "concept_id": "thermodynamics_laws",
+    "description": "First law, work, heat, internal energy, and heat engines. Example problems: \u6c7d\u5316\u8fc7\u7a0b\u3002\u538b\u5f3a\u4e3a $1.013 \\times 10^{5} \\mathrm{~Pa}$ \u65f6, 1 mol \u7684\u6c34\u5728 $100^{\\circ} \\mathrm{C}$ \u53d8\u6210\u6c34\u84b8\u6c14, \u5b83\u7684\u5185\u80fd\u589e\u52a0\u591a\u5c11\uff1f\u5df2\u77e5\u5728\u6b64\u538b\u5f3a\u548c\u6e29\u5ea6\u4e0b\uff0c\u6c34\u548c\u6c34\u84b8\u6c14\u7684\u6469\u5c14\u4f53\u79ef\u5206\u522b\u4e3a $V_{1, \\mathrm{~m}}=18.8 \\mathrm{~cm}^{3} / \\mathrm{mol}$ \u548c $V_{\\phi, \\mathrm{m}}=3.01 \\times 10^{4} \\mathrm{~cm}^{3} The process of vaporization. At a pressure of $1.013 \\times 10^{5} \\mathrm{~Pa}$, how much does the internal energy of 1 mol of water increase when it turns into steam at $100^{\\circ} \\mathrm{C}$? It is known that at this pressure and tempe \u70ed\u6c34\u71b5\u53d8\u3002\u628a 1 kg, 20\u00b0C \u7684\u6c34\u653e\u5230 100\u00b0C \u7684\u7089\u5b50\u4e0a\u52a0\u70ed, \u6700\u540e\u8fbe\u5230 100\u00b0C, \u6c34\u7684\u6bd4\u70ed\u662f 4.18 \u00d7 10\u00b3 J/(kg \u00b7 K) \u3002\u5206\u522b\u6c42\u6c34\u548c\u7089\u5b50\u7684\u71b5\u53d8 \u0394S_w, \u0394S_l \u3002",
+    "difficulty": 0.58,
+    "name": "Thermodynamics laws"
+  },
+  {
+    "concept_id": "vectors",
+    "description": "Vector magnitude, direction, components, and addition. Example problems: \u5c06\u6241\u5e73\u7684\u77f3\u5b50\u5411\u6c34\u9762\u5feb\u901f\u629b\u51fa, \u77f3\u5b50\u53ef\u80fd\u4f1a\u5728\u6c34\u9762\u4e0a\u4e00\u8df3\u4e00\u8df3\u5730\u98de\u5411\u8fdc\u65b9\uff0c\u4fd7\u79f0\"\u6253\u6c34\u6f02\"\u3002\u8981\u4f7f\u77f3\u5b50\u4ece\u6c34\u9762\u8df3\u8d77\u4ea7\u751f\"\u6c34\u6f02\"\u6548\u679c\uff0c\u77f3\u5b50\u63a5\u89e6\u6c34\u9762\u65f6\u7684\u901f\u5ea6\u65b9\u5411\u4e0e\u6c34\u9762\u7684\u5939\u89d2\u4e0d\u80fd\u5927\u4e8e $\\theta$ \u3002\u4e3a\u4e86\u89c2\u5bdf\u5230\"\u6c34\u6f02\"\uff0c\u4e00\u540c\u5b66\u5c06\u4e00\u77f3\u5b50\u4ece\u8ddd\u6c34\u9762\u9ad8\u5ea6\u4e3a $h$ \u5904\u6c34\u5e73\u629b\u51fa\uff0c\u629b\u51fa\u901f\u5ea6\u7684\u6700\u5c0f\u503c\u4e3a\u591a\u5c11\uff1f\uff08\u4e0d\u8ba1\u77f3\u5b50\u5728\u7a7a\u4e2d\u98de\u884c\u65f6\u7684\u7a7a\u6c14\u963b\u529b\uff0c\u91cd\u529b\u52a0\u901f\u5ea6\u5927\u5c0f\u4e3a $g$ \uff09 To make a flat stone skip across the water surface when thrown quickly, the stone may bounce and fly towards the distance, commonly known as \"stone skipping.\" To achieve the \"stone skipping\" effect, the angle between the direction of the st \u4e00\u8f86\u6c7d\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e00\u6b21\u5b89\u88c5\u6210\u4e0e\u6c34\u5e73\u65b9\u5411\u503e\u659c\u89d2\u4e3a $\\beta_{1}=30^{\\circ}$ \uff0c\u53e6\u4e00\u6b21\u5b89\u88c5\u6210\u503e\u89d2\u4e3a $\\beta_{2}=15^{\\circ}$ \u3002\u95ee\u6c7d\u8f66\u4e24\u6b21\u901f\u5ea6\u4e4b\u6bd4 $\\frac{v_{1}}{v_{2}}$ \u4e3a\u591a\u5c11\u65f6\uff0c\u53f8\u673a\u90fd\u662f\u770b\u89c1\u51b0\u96f9\u90fd\u662f\u4ee5\u575a\u76f4\u65b9\u5411\u4ece\u8f66\u7684\u6b63\u9762\u73bb\u7483\u4e0a\u5f39\u5f00\uff1f\uff08\u51b0\u96f9\u76f8\u5bf9\u5730\u9762\u662f\u575a\u76f4\u4e0b\u843d\u7684\uff09",
+    "difficulty": 0.22,
+    "name": "Vectors"
+  },
+  {
+    "concept_id": "wave_optics",
+    "description": "Interference, diffraction, and polarization. Example problems: \u7528\u767d\u5149\u4f5c\u5149\u6e90\u89c2\u5bdf\u53cc\u7f1d\u5e72\u6d89\u3002\u8bbe\u7f1d\u95f4\u8ddd\u4e3a $d$ \uff0c\u8bd5\u6c42\u80fd\u89c2\u5bdf\u5230\u7684\u6e05\u6670\u53ef\u89c1\u5149\u8c31\u7684\u7ea7\u6b21\u3002 Use white light as the light source to observe double-slit interference. Let the slit spacing be $d$. Try to find the order of the clearly visible spectrum that can be observed. \u5728\u901a\u5e38\u4eae\u5ea6\u4e0b, \u4eba\u773c\u77b3\u5b54\u76f4\u5f84\u7ea6\u4e3a 3 mm , \u540c\u4eba\u773c\u7684\u6700\u5c0f\u5206\u8fa8\u89d2\u662f\u591a\u5927? \u8fdc\u5904\u4e24\u6839\u7ec6\u4e1d\u4e4b\u95f4\u7684\u8ddd\u79bb\u4e3a $2.0 \\mathrm{~mm}$, \u540c\u7ec6\u4e1d\u79bb\u5f00\u591a\u8fdc\u65f6\u4eba\u773c\u6070\u80fd\u5206\u8fa8?",
+    "difficulty": 0.58,
+    "name": "Wave optics"
+  },
+  {
+    "concept_id": "waves",
+    "description": "Wave speed, frequency, wavelength, superposition, and standing waves.",
+    "difficulty": 0.42,
+    "name": "Waves"
+  },
+  {
+    "concept_id": "work_energy",
+    "description": "Work, kinetic energy, potential energy, and energy conservation.",
+    "difficulty": 0.42,
+    "name": "Work and energy"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "Atomic and Modern Physics": [
+    "atomic_structure",
+    "photoelectric_effect",
+    "nuclear_physics"
+  ],
+  "Electromagnetism": [
+    "current_resistance",
+    "magnetism",
+    "electromagnetic_induction"
+  ],
+  "Electronic Devices": [
+    "current_resistance",
+    "semiconductors"
+  ],
+  "Electrostatics and Current Electricity": [
+    "electrostatics",
+    "current_resistance",
+    "dc_circuits",
+    "capacitance"
+  ],
+  "Kinematics": [
+    "measurement_units",
+    "vectors",
+    "kinematics_motion"
+  ],
+  "Mechanics": [
+    "kinematics_motion",
+    "newton_laws",
+    "work_energy",
+    "momentum"
+  ],
+  "Optics": [
+    "reflection",
+    "refraction",
+    "lenses",
+    "wave_optics"
+  ],
+  "Periodic Motion": [
+    "shm",
+    "waves"
+  ],
+  "Thermodynamics": [
+    "heat_temperature",
+    "gas_laws",
+    "thermodynamics_laws"
+  ],
+  "Waves and Oscillations": [
+    "shm",
+    "waves",
+    "sound"
+  ]
+}

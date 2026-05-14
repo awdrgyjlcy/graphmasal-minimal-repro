@@ -1,0 +1,49 @@
+{
+  "circuit_series_parallel": [
+    "dc_circuits",
+    "current_resistance"
+  ],
+  "energy_conservation": [
+    "work_energy",
+    "heat_temperature"
+  ],
+  "field_potential": [
+    "electrostatics",
+    "current_resistance"
+  ],
+  "force_motion": [
+    "newton_laws"
+  ],
+  "formula_recall": [
+    "measurement_units",
+    "shm"
+  ],
+  "image_lens": [
+    "lenses"
+  ],
+  "proportionality": [
+    "measurement_units",
+    "shm"
+  ],
+  "quantum_threshold": [
+    "photoelectric_effect"
+  ],
+  "sign_direction": [
+    "vectors",
+    "shm"
+  ],
+  "thermal_process": [
+    "thermodynamics_laws"
+  ],
+  "unit_conversion": [
+    "measurement_units",
+    "shm"
+  ],
+  "vector_scalar": [
+    "vectors",
+    "current_resistance"
+  ],
+  "wave_relation": [
+    "waves"
+  ]
+}
